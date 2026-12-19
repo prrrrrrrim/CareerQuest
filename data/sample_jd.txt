@@ -1,0 +1,17 @@
+AI / Machine Learning Engineer (New Graduate)
+
+We are looking for a machine learning engineer to build and ship models that power our recommendation and search products.
+
+Responsibilities
+- Design, train and evaluate machine learning and deep learning models using Python, PyTorch and scikit-learn
+- Build data pipelines with SQL and Pandas to prepare training data
+- Work with NLP and large language models (LLMs), including retrieval-augmented generation (RAG) prototypes
+- Package and deploy models with Docker and serve them through REST APIs on AWS
+- Track experiments and model versions with MLflow; collaborate using Git and CI/CD
+- Communicate results to product managers and stakeholders
+
+Requirements
+- Strong Python and SQL skills; solid statistics fundamentals
+- Experience with machine learning, ideally deep learning and NLP
+- Familiarity with Docker, Linux and cloud platforms (AWS or GCP)
+- Good communication skills

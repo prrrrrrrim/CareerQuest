@@ -1,0 +1,31 @@
+{
+  "name": "Alex Wu",
+  "education": [
+    "National Chiao Tung University, B.S. Statistics | Sep 2022 - Jun 2026"
+  ],
+  "experience": [
+    {
+      "heading": "Business Analyst Intern, Example Bank | Jul 2025 - Sep 2025",
+      "bullets": [
+        "Responsible for weekly reports for the credit team",
+        "Built Tableau dashboards that tracked 15 KPIs across 4 branches",
+        "Automated Excel reconciliation with Python, saving 6 hours per week",
+        "Helped with various data tasks"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "heading": "Customer Churn Analysis",
+      "bullets": [
+        "Analyzed 20,000 customer records with SQL and pandas to find the top churn drivers",
+        "Was involved in presenting findings to classmates"
+      ]
+    }
+  ],
+  "skills": [
+    "Languages: Python, SQL, R",
+    "Tools: Excel, Tableau, Git"
+  ],
+  "role": "Data Analyst"
+}

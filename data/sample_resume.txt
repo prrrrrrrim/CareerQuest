@@ -1,0 +1,32 @@
+Mei-Ling Chen
+meiling.chen@example.com | +886 912 345 678 | github.com/meilingchen
+
+SUMMARY
+Final-year computer science student interested in data and machine learning roles.
+
+EDUCATION
+National Tsing Hua University, B.S. Computer Science | Sep 2022 - Jun 2026
+- GPA 3.8/4.3, relevant coursework: databases, statistics, machine learning
+
+EXPERIENCE
+Data Intern, Example Retail Co. | Jul 2025 - Sep 2025
+- Responsible for team meetings and weekly reports
+- Built dashboards in Tableau to track sales performance
+- Cleaned and merged 12 sales tables in Python and pandas, cutting monthly report preparation time by 40%
+- Helped with various data tasks for the analytics team
+
+Teaching Assistant, Intro to Programming | Feb 2025 - Jun 2025
+- Worked on grading homework and answering student questions
+- Tutored 60 students in Python, raising average quiz scores by 12%
+
+PROJECTS
+Movie Recommender
+- Developed a recommender using scikit-learn and collaborative filtering on 1M ratings
+- Was involved in testing and writing documentation
+
+Campus Bike Share Analysis
+- Analyzed 50,000 trips with SQL and matplotlib to find the three busiest stations
+
+SKILLS
+Languages: Python, SQL, Java, HTML
+Tools: Git, Excel, Tableau, Jupyter

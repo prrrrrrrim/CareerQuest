@@ -1,0 +1,1 @@
+Software Engineer. Build and maintain backend services using Python or Java, REST APIs and SQL databases. Write unit tests, use Git and CI/CD, containerize with Docker. Strong data structures and algorithms. Experience with system design, microservices and Linux is a plus.

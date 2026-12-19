@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CareerQuest</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">C</span> CareerQuest <span class="sub">AI resume &amp; career optimizer</span></div>
+  <div id="engineInfo" class="muted small"></div>
+</header>
+
+<main>
+  <section class="card" id="inputs">
+    <h2>1. Upload and target</h2>
+    <div class="grid3">
+      <div>
+        <label for="file">Resume (PDF, DOCX or TXT)</label>
+        <input type="file" id="file" accept=".pdf,.docx,.txt">
+        <label for="resumeText" class="mt">…or paste resume text</label>
+        <textarea id="resumeText" rows="7" placeholder="Paste resume text here"></textarea>
+      </div>
+      <div>
+        <label for="jd">Target job description</label>
+        <textarea id="jd" rows="11" placeholder="Paste the job description"></textarea>
+      </div>
+      <div>
+        <label for="role">Role preset (used if the JD names few skills)</label>
+        <select id="role"></select>
+        <label for="goal" class="mt">Long-term goal</label>
+        <input id="goal" type="text" value="Senior AI Engineer in 5 years">
+        <div class="row mt">
+          <button id="analyze" class="primary">Analyze</button>
+          <button id="sample" class="ghost">Load sample</button>
+        </div>
+        <div id="status" class="small muted mt" role="status"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="results" hidden>
+    <section class="stats">
+      <div class="stat"><div class="lbl">Match score</div><div class="val"><span id="mBefore">–</span> → <span id="mAfter">–</span></div><div class="small muted" id="mNote"></div></div>
+      <div class="stat"><div class="lbl">Impact score</div><div class="val"><span id="impVal">–</span><span class="muted">/100</span></div>
+        <div class="meter"><div id="impBar"></div></div><div class="small muted" id="impCounts"></div></div>
+      <div class="stat"><div class="lbl">Skills unlocked</div><div class="val"><span id="skVal">–</span></div><div class="small muted" id="skNote"></div></div>
+      <div class="stat"><div class="lbl">Pipeline</div><div class="val" id="latVal">–</div><div class="small muted" id="metaNote"></div></div>
+    </section>
+
+    <div class="cols">
+      <section class="card" id="impactCard">
+        <div class="head"><h2>2. Impact score overlay</h2>
+          <button id="applyAll" class="ghost">Apply all rewrites</button></div>
+        <p class="small muted">Edit any bullet: score and colour update live. <span class="chip red">weak</span> <span class="chip amber">okay</span> <span class="chip green">strong</span> Replace every <mark class="ph">[placeholder]</mark> with your real number.</p>
+        <div id="bullets"></div>
+      </section>
+
+      <section class="card" id="treeCard">
+        <div class="head"><h2>3. Skill tree</h2><span id="treeNote" class="small muted"></span></div>
+        <div id="treeWrap"><svg id="tree" role="img" aria-label="Skill tree"></svg></div>
+        <div class="legend small"><span class="dot u"></span>unlocked <span class="dot p"></span>partial <span class="dot l"></span>locked <span class="muted">· dashed = prerequisite only</span></div>
+        <div id="nodePanel" class="panel muted">Click a node to see evidence or a learning path.</div>
+      </section>
+    </div>
+
+    <section class="card" id="timeCard">
+      <h2>4. Resume Time Machine</h2>
+      <div id="goalLine" class="small muted"></div>
+      <div id="timeline" class="timeline"></div>
+    </section>
+
+    <section class="card" id="exportCard">
+      <div class="head"><h2>5. Export</h2></div>
+      <div class="row">
+        <label for="tpl" class="inline">Template</label>
+        <select id="tpl"><option value="classic">Classic</option><option value="teal">Teal</option><option value="navy">Navy</option></select>
+        <button id="exportBtn" class="primary">Download ATS-ready PDF</button>
+        <span id="exportNote" class="small muted"></span>
+      </div>
+    </section>
+  </div>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

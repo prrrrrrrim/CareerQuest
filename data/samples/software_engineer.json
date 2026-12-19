@@ -1,0 +1,31 @@
+{
+  "name": "Jordan Lin",
+  "education": [
+    "National Cheng Kung University, B.S. Computer Science | Sep 2022 - Jun 2026"
+  ],
+  "experience": [
+    {
+      "heading": "Backend Intern, Example Cloud | Jul 2025 - Sep 2025",
+      "bullets": [
+        "Developed REST APIs in Python and FastAPI serving 200 requests per second",
+        "Worked on bug fixes and code reviews",
+        "Reduced test run time by 35% by parallelizing unit tests with pytest",
+        "Responsible for team documentation"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "heading": "Chat Server",
+      "bullets": [
+        "Designed a websocket chat server in Java supporting 500 concurrent users",
+        "Assisted with deployment using Docker"
+      ]
+    }
+  ],
+  "skills": [
+    "Languages: Python, Java, JavaScript, SQL",
+    "Tools: Git, Docker, Linux, GitHub Actions"
+  ],
+  "role": "Software Engineer"
+}

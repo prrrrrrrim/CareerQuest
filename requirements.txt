@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+pypdf
+python-docx
+scikit-learn
+numpy
+jinja2
+weasyprint
+reportlab            # only for make_samples.py
+# optional, enables dense embeddings (otherwise TF-IDF fallback is used):
+# sentence-transformers

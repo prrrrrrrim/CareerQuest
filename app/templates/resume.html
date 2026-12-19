@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ r.name or "Resume" }}</title>
+<style>
+  @page { size: A4; margin: 14mm 15mm; }
+  body { font-family: "Helvetica", "Arial", "DejaVu Sans", sans-serif; font-size: 10pt; line-height: 1.38; color: #111; }
+  h1 { font-size: 20pt; margin: 0 0 2pt 0; letter-spacing: .2pt; }
+  .contact { font-size: 9.5pt; color: #333; margin-bottom: 8pt; }
+  h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: .6pt; border-bottom: 1px solid {{ accent }}; color: {{ accent }}; padding-bottom: 1.5pt; margin: 11pt 0 5pt 0; }
+  .entry { margin-bottom: 6pt; page-break-inside: avoid; }
+  .head { font-weight: bold; }
+  ul { margin: 2pt 0 0 0; padding-left: 14pt; }
+  li { margin-bottom: 1.5pt; }
+  p { margin: 0 0 3pt 0; }
+</style>
+</head>
+<body>
+  <h1>{{ r.name }}</h1>
+  {% if r.contact %}<div class="contact">{{ r.contact | join("  |  ") }}</div>{% endif %}
+
+  {% if r.summary %}
+  <h2>Summary</h2>
+  <p>{{ r.summary }}</p>
+  {% endif %}
+
+  {% if r.skills %}
+  <h2>Skills</h2>
+  {% for line in r.skills %}<p>{{ line }}</p>{% endfor %}
+  {% endif %}
+
+  {% if r.experience %}
+  <h2>Experience</h2>
+  {% for e in r.experience %}
+  <div class="entry">
+    {% if e.heading %}<div class="head">{{ e.heading }}</div>{% endif %}
+    {% if e.bullets %}<ul>{% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {% if r.projects %}
+  <h2>Projects</h2>
+  {% for e in r.projects %}
+  <div class="entry">
+    {% if e.heading %}<div class="head">{{ e.heading }}</div>{% endif %}
+    {% if e.bullets %}<ul>{% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {% if r.education %}
+  <h2>Education</h2>
+  {% for e in r.education %}
+  <div class="entry">
+    {% if e.heading %}<div class="head">{{ e.heading }}</div>{% endif %}
+    {% if e.bullets %}<ul>{% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {% if r.other %}
+  <h2>Additional</h2>
+  {% for line in r.other %}<p>{{ line }}</p>{% endfor %}
+  {% endif %}
+</body>
+</html>

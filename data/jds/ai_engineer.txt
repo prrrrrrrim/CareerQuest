@@ -1,0 +1,1 @@
+AI Engineer. Train and deploy machine learning and deep learning models with Python and PyTorch. Work on NLP and large language models (LLMs) including RAG. Use Docker, MLflow and AWS for MLOps. Strong statistics, SQL and Git. Communicate results to stakeholders.

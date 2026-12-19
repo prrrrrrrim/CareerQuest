@@ -1,0 +1,31 @@
+{
+  "name": "Sam Huang",
+  "education": [
+    "National Taiwan University, B.A. Business Administration | Sep 2022 - Jun 2026"
+  ],
+  "experience": [
+    {
+      "heading": "Product Intern, Example App | Jun 2025 - Aug 2025",
+      "bullets": [
+        "Responsible for backlog grooming and sprint meetings",
+        "Conducted 12 user interviews that shaped the onboarding redesign, lifting activation by 9%",
+        "Wrote user stories and prioritized the roadmap with engineering",
+        "Helped with analytics reports"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "heading": "Campus Food App",
+      "bullets": [
+        "Led a team of 5 to prototype wireframes in Figma and test them with 30 students",
+        "Was part of the launch planning"
+      ]
+    }
+  ],
+  "skills": [
+    "Product: Agile, Scrum, Jira, Figma",
+    "Analytics: SQL, Google Analytics, Excel"
+  ],
+  "role": "Product Manager"
+}

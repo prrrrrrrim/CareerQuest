@@ -1,0 +1,31 @@
+{
+  "name": "Casey Tsai",
+  "education": [
+    "National Tsing Hua University, M.S. Computer Science | Sep 2024 - Jun 2026"
+  ],
+  "experience": [
+    {
+      "heading": "ML Intern, Example AI Lab | Jul 2025 - Sep 2025",
+      "bullets": [
+        "Fine-tuned a BERT model for sentiment analysis, improving F1 from 0.71 to 0.83",
+        "Worked on data labeling and evaluation scripts",
+        "Responsible for experiment tracking",
+        "Deployed a PyTorch model behind a FastAPI endpoint with Docker"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "heading": "Document Q&A",
+      "bullets": [
+        "Built a retrieval-augmented generation (RAG) demo with LangChain over 500 PDF pages",
+        "Helped with prompt tests"
+      ]
+    }
+  ],
+  "skills": [
+    "Languages: Python, SQL",
+    "ML: PyTorch, scikit-learn, Hugging Face, MLflow, Docker, AWS"
+  ],
+  "role": "AI Engineer"
+}
